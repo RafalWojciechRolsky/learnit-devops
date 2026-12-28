@@ -1,0 +1,27 @@
+# ll: szczegółowa lista plików, także ukrytych
+alias ll='ls -alF --color=auto'
+
+# la: lista prawie wszystkich plików, bez . i ..
+alias la='ls -A --color=auto'
+
+# ..: szybki powrót o katalog wyżej
+alias ..='cd ..'
+
+# gst: krótki status gita z nazwą gałęzi
+alias gst='git status --short --branch'
+
+# glog: dziesięć ostatnich commitów w jednej linii
+alias glog='git log --oneline -10'
+
+# mkcd: tworzy katalog i od razu do niego wchodzi
+mkcd() {
+ [ -z "$1" ] && echo "Podaj nazwę katalogu" && return 1
+ mkdir -p "$1" && cd "$1"
+}
+
+# gclone: klonuje repozytorium i wchodzi do niego
+gclone() {
+  [ -z "$1" ] && echo "Podaj URL repozytorium" && return 1
+  git clone "$1" || return 1
+  cd "$(basename "$1" .git)" || return 1
+}
