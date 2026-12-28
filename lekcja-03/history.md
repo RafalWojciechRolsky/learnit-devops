@@ -522,3 +522,35 @@
   522  cat wszystko.txt
   523  ls -l wyniki.txt bledy.txt wszystko.txt
   524  history > ~/devops-kurs/lekcja-03/history.md
+  525  cd ~/devops-kurs
+  526  cat lekcja-03/rozdzielone-dzienniki.md
+  527  git add . 
+  528  git commit -m "lekcja 3: rozdzielone dzienniki"
+  529  git push
+  530  nano ~/.bash_aliases
+  531  source ~/.bashrc
+  532  type ll
+  533  type la
+  534  type ..
+  535  type ..gst
+  536  type .gst
+  537  type gst
+  538  type glog
+  539  type mkcd
+  540  type gclone
+  541  bash -ic 'type ll la gst glog mkcd gclone'
+  542  mkdir -p ~/devops-kurs/dotfiles
+  543  cp ~/.bash_aliases ~/devops-kurs/dotfiles/bash_aliases
+  544  git ad d. 
+  545  git add .
+  546  git commit -m "lekcja 3: osobisty zestaw skrótów"
+  547  git push
+  548  apt policy ufw
+  549  clerar
+  550  clear
+  551  apt policy ufw
+  552  apt show ufw
+  553  apt-cache depends ufw
+  554  dpkg -L ufw | wc -l
+  555  dpkg -L ufw | grep '^/etc/'
+  556  history > ~/devops-kurs/lekcja-03/history.md
