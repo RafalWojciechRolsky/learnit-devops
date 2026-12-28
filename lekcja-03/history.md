@@ -554,3 +554,65 @@
   554  dpkg -L ufw | wc -l
   555  dpkg -L ufw | grep '^/etc/'
   556  history > ~/devops-kurs/lekcja-03/history.md
+  557  cd ~/devops-kurs
+  558  cat lekcja-03/karta-pakietu-ufw.md
+  559  git add . 
+  560  git commit -m "lekcja 3: karta pakietu ufw"
+  561  git push
+  562  ./lekcja-03/raport-dpkg.sh 
+  563  ls -l ~/piaskownica/raport-dpkg-2026-12-28.txt
+  564  cat /var/log/dpkg.log
+  565  grep 'install' /var/log/dpkg.log
+  566  grep ' install ' /var/log/dpkg.log
+  567  grep -c ' install ' /var/log/dpkg.log
+  568  grep ' install ' /var/log/dpkg.log | uniq -c
+  569  grep ' install ' /var/log/dpkg.log | uniq -c | wc -l
+  570  echo  'grep " install " /var/log/dpkg.log | uniq -c | wc -l'
+  571  echo  grep " install " /var/log/dpkg.log | uniq -c | wc -l
+  572  echo  grep ' install   /var/log/dpkg.log | uniq -c | wc -l
+  573  echo  grep ' install ' /var/log/dpkg.log | uniq -c | wc -l
+  574  echo grep ' install ' /var/log/dpkg.log | uniq -c | wc -l
+  575  grep ' install ' /var/log/dpkg.log | uniq -c | wc -l
+  576  echo "łączną liczbę operacji: "; grep -c  /var/log/dpkg.log 
+  577  echo "łączną liczbę operacji: " && grep -c  /var/log/dpkg.log 
+  578  echo "łączną liczbę operacji: " grep -c  /var/log/dpkg.log 
+  579  echo "łączną liczbę operacji: " && grep -c  /var/log/dpkg.log 
+  580  echo "łączną liczbę operacji: " && cat /var/log/dpkg.log | wc -l
+  581  echo "łączną liczbę operacji: " ;  cat /var/log/dpkg.log | wc -l
+  582  echo "łączną liczbę operacji: " ;  cat /var/log/dpkg.log | wc -l ; echo "liczbę operacji instalacji: " ; grep ' install ' /var/log/dpkg.log 
+  583  echo "łączną liczbę operacji: " ;  cat /var/log/dpkg.log | wc -l ; echo "liczbę operacji instalacji: " ; grep -c ' install ' /var/log/dpkg.log 
+  584  echo "łączną liczbę operacji: " ;  cat /var/log/dpkg.log | wc -l ; echo "liczbę operacji instalacji: " ; grep -c ' install ' /var/log/dpkg.log ; echo "dziesięć najczęściej występujących pakietów:  " ; cut -d' ' -f4
+  585  echo "łączną liczbę operacji: " ;  cat /var/log/dpkg.log | wc -l ; echo "liczbę operacji instalacji: " ; grep -c ' install ' /var/log/dpkg.log ; echo "dziesięć najczęściej występujących pakietów:  " ; cut -d' ' -f4 /var/log/dpkg.log
+  586  echo "łączną liczbę operacji: " ;  cat /var/log/dpkg.log | wc -l ; echo "liczbę operacji instalacji: " ; grep -c ' install ' /var/log/dpkg.log ; echo "dziesięć najczęściej występujących pakietów:  " ; cut -d' ' -f4 /var/log/dpkg.log | sort | uniq -c | head -10
+  587* 
+  588  echo "łączną liczbę operacji: " ;  cat /var/log/dpkg.log | wc -l ; echo "liczbę operacji instalacji: " ; grep -c ' install ' /var/log/dpkg.log ; echo "dziesięć najczęściej występujących pakietów:  " ; cut -d' ' -f4 /var/log/dpkg.log | sort | uniq -c | head -10 ; sort -k1 /var/log/dpkg.log | head -5
+  589  echo "łączną liczbę operacji: " ;  cat /var/log/dpkg.log | wc -l ; echo "liczbę operacji instalacji: " ; grep -c ' install ' /var/log/dpkg.log ; echo "dziesięć najczęściej występujących pakietów:  " ; cut -d' ' -f4 /var/log/dpkg.log | sort | uniq -c | head -10 ; sort -k1 /var/log/dpkg.log | head -10
+  590  echo "łączną liczbę operacji: " ;  cat /var/log/dpkg.log | wc -l ; echo "liczbę operacji instalacji: " ; grep -c ' install ' /var/log/dpkg.log ; echo "dziesięć najczęściej występujących pakietów:  " ; cut -d' ' -f4 /var/log/dpkg.log | sort | cut -d' ' -f1 
+  591  echo "łączną liczbę operacji: " ;  cat /var/log/dpkg.log | wc -l ; echo "liczbę operacji instalacji: " ; grep -c ' install ' /var/log/dpkg.log ; echo "dziesięć najczęściej występujących pakietów:  " ; cut -d' ' -f4 /var/log/dpkg.log | sort | cut -d' ' -f1 | uniq -c | head -5
+  592  echo "łączną liczbę operacji: " ;  cat /var/log/dpkg.log | wc -l ; echo "liczbę operacji instalacji: " ; grep -c ' install ' /var/log/dpkg.log ; echo "dziesięć najczęściej występujących pakietów:  " ; cut -d' ' -f4 /var/log/dpkg.log | sort | cut -d' ' -f1 | uniq -c 
+  593  echo "łączną liczbę operacji: " ;  cat /var/log/dpkg.log | wc -l ; echo "liczbę operacji instalacji: " ; grep -c ' install ' /var/log/dpkg.log ; echo "dziesięć najczęściej występujących pakietów:  " ; echo "Datat: "; cut -d' ' -f4 /var/log/dpkg.log | sort | cut -d' ' -f1 | uniq -c 
+  594  echo "łączną liczbę operacji: " ;  cat /var/log/dpkg.log | wc -l ; echo "liczbę operacji instalacji: " ; grep -c ' install ' /var/log/dpkg.log ; echo "dziesięć najczęściej występujących pakietów:  " ; echo "Datat: "; cut -d' ' -f4 /var/log/dpkg.log | sort | cut -d' ' -f1 | uniq -c | head -5
+  595  echo "łączną liczbę operacji: " ;  cat /var/log/dpkg.log | wc -l ; echo "liczbę operacji instalacji: " ; grep -c ' install ' /var/log/dpkg.log ; echo "dziesięć najczęściej występujących pakietów:  " ; echo "Datat: "; cut -d' ' -f4 /var/log/dpkg.log | sort | cut -d' ' -f1 |
+  596* echo "łączną liczbę operacji: " ;  cat /var/log/dpkg.log | wc -l ; echo "liczbę operacji instalacji: " ; grep -c ' install ' /var/log/dpkg.log ; echo "dziesięć najczęściej występujących pakietów:  " ; echo "Datat: "; cut -d' ' -f4 /var/log/dpkg.log | sort | cut -
+  597  echo "łączną liczbę operacji: " ;  cat /var/log/dpkg.log | wc -l ; echo "liczbę operacji instalacji: " ; grep -c ' install ' /var/log/dpkg.log ; echo "dziesięć najczęściej występujących pakietów:  " ; cut -d' ' -f4 /var/log/dpkg.log | sort | uniq -c | head -10 ; sort -k1 /var/log/dpkg.log | head -10
+  598  echo "łączną liczbę operacji: " ;  cat /var/log/dpkg.log | wc -l ; echo "liczbę operacji instalacji: " ; grep -c ' install ' /var/log/dpkg.log ; echo "dziesięć najczęściej występujących pakietów:  " ; cut -d' ' -f4 /var/log/dpkg.log | sort | uniq -c | head -10 ; sort -k1 /var/log/dpkg.log | cut -d' ' -f1 | head -5 
+  599  echo "łączną liczbę operacji: " ;  cat /var/log/dpkg.log | wc -l ; echo "liczbę operacji instalacji: " ; grep -c ' install ' /var/log/dpkg.log ; echo "dziesięć najczęściej występujących pakietów:  " ; cut -d' ' -f4 /var/log/dpkg.log | sort | uniq -c | head -10 ; sort -k1 /var/log/dpkg.log | cut -d' ' -f1 | uniq -c
+  600  echo "łączną liczbę operacji: " ;  cat /var/log/dpkg.log | wc -l ; echo "liczbę operacji instalacji: " ; grep -c ' install ' /var/log/dpkg.log ; echo "dziesięć najczęściej występujących pakietów:  " ; cut -d' ' -f4 /var/log/dpkg.log | sort | uniq -c | head -10 ; sort -k1 /var/log/dpkg.log | cut -d' ' -f1 | head -5 
+  601  echo "łączną liczbę operacji: " ;  cat /var/log/dpkg.log | wc -l ; echo "liczbę operacji instalacji: " ; grep -c ' install ' /var/log/dpkg.log ; echo "dziesięć najczęściej występujących pakietów:  " ; cut -d' ' -f4 /var/log/dpkg.log | sort | uniq -c | head -10 ; sort -k1 /var/log/dpkg.log | cut -d' ' -f1 | uniq -c
+  602  echo "łączną liczbę operacji: " ;  cat /var/log/dpkg.log | wc -l ; echo "liczbę operacji instalacji: " ; grep -c ' install ' /var/log/dpkg.log ; echo "dziesięć najczęściej występujących pakietów:  " ; cut -d' ' -f4 /var/log/dpkg.log | sort | uniq -c | head -10 ; sort -k1 /var/log/dpkg.log | cut -d' ' -f1 | uniq -c | cut -d' ' -f2 
+  603  echo "łączną liczbę operacji: " ;  cat /var/log/dpkg.log | wc -l ; echo "liczbę operacji instalacji: " ; grep -c ' install ' /var/log/dpkg.log ; echo "dziesięć najczęściej występujących pakietów:  " ; cut -d' ' -f4 /var/log/dpkg.log | sort | uniq -c | head -10 ; sort -k1 /var/log/dpkg.log | cut -d' ' -f1 | uniq -c | cut -d' ' -f1 
+  604  echo "łączną liczbę operacji: " ;  cat /var/log/dpkg.log | wc -l ; echo "liczbę operacji instalacji: " ; grep -c ' install ' /var/log/dpkg.log ; echo "dziesięć najczęściej występujących pakietów:  " ; cut -d' ' -f4 /var/log/dpkg.log | sort | uniq -c | head -10 ; sort -k1 /var/log/dpkg.log | cut -d' ' -f1 | uniq -c 
+  605  echo "łączną liczbę operacji: " ;  cat /var/log/dpkg.log | wc -l ; echo "liczbę operacji instalacji: " ; grep -c ' install ' /var/log/dpkg.log ; echo "dziesięć najczęściej występujących pakietów:  " ; cut -d' ' -f4 /var/log/dpkg.log | sort | uniq -c | head -10 ; sort -k1 /var/log/dpkg.log | cut -d' ' -f1 | uniq -c | cut -d' '
+  606  echo "łączną liczbę operacji: " ;  cat /var/log/dpkg.log | wc -l ; echo "liczbę operacji instalacji: " ; grep -c ' install ' /var/log/dpkg.log ; echo "dziesięć najczęściej występujących pakietów:  " ; cut -d' ' -f4 /var/log/dpkg.log | sort | uniq -c | head -10 ; sort -k1 /var/log/dpkg.log | cut -d' ' -f1 | uniq -c | cut -d' ' -f1
+  607  echo "łączną liczbę operacji: " ;  cat /var/log/dpkg.log | wc -l ; echo "liczbę operacji instalacji: " ; grep -c ' install ' /var/log/dpkg.log ; echo "dziesięć najczęściej występujących pakietów:  " ; cut -d' ' -f4 /var/log/dpkg.log | sort | uniq -c | head -10 ; sort -k1 /var/log/dpkg.log | cut -d' ' -f1 | uniq -c | cut -d' ' -f2
+  608  echo "łączną liczbę operacji: " ;  cat /var/log/dpkg.log | wc -l ; echo "liczbę operacji instalacji: " ; grep -c ' install ' /var/log/dpkg.log ; echo "dziesięć najczęściej występujących pakietów:  " ; cut -d' ' -f4 /var/log/dpkg.log | sort | uniq -c | head -10 ; echo "data pierwszej instalacji: "; sort -k1 /var/log/dpkg.log | cut -d' ' -f1 | uniq -c | head -1 ; echo "data ostatniej instalacji: " ; sort -k1 -r /var/log/dpkg.log | cut -d' ' -f1 | uniq -c | tail -n 1  
+  609  echo "Wszystkie operacje: $(wc -l < /var/log/dpkg.log)"
+  610  echo "Operacje instalacji: $(grep -c ' install ' /var/log/dpkg.log)"
+  611  echo "Top 10 pakietów:"; grep ' install ' /var/log/dpkg.log | cut -d' ' -f4 | cut -d: -f1 | sort | uniq -c | sort -rn | head -10
+  612  echo "Pierwszy wpis: $(head -1 /var/log/dpkg.log | cut -d' ' -f1)"
+  613  echo "Ostatni wpis: $(tail -1 /var/log/dpkg.log | cut -d' ' -f1)"
+  614  ./lekcja-03/raport-dpkg.sh
+  615  ls -l ~/piaskownica/raport-dpkg-2026-12-28.txt
+  616  md5sum ~/piaskownica/raport-dpkg-2026-12-28.txt
+  617  ./lekcja-03/raport-dpkg.sh /var/log/nieistnieje.log
+  618  history > ~/devops-kurs/lekcja-03/history.md
