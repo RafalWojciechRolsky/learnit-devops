@@ -616,3 +616,9 @@
   616  md5sum ~/piaskownica/raport-dpkg-2026-12-28.txt
   617  ./lekcja-03/raport-dpkg.sh /var/log/nieistnieje.log
   618  history > ~/devops-kurs/lekcja-03/history.md
+  619  git add . 
+  620  git commit -m "lekcja 3: raport z dpkg.log"
+  621  git push
+  622  cat audyt-ai.md
+  623  cat lekcja-03/audyt-ai.md 
+  624  history > ~/devops-kurs/lekcja-03/history.md
