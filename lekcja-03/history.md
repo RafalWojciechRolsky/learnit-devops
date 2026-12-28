@@ -505,3 +505,20 @@
   505  echo "2: $2"
   506  echo "liczba: $#"
   507  history > ~/devops-kurs/lekcja-03/history.md
+  508  wc -l ~/devops-kurs/lekcja-03/history.md
+  509  cd ~/devops-kurs
+  510  git add lekcja-03/notatka-cudzyslowy.md lekcja-03/history.md
+  511  git commit -m "lekcja 3: notatka o cudzysłowach i historia"
+  512  git push
+  513  mkdir -p ~/piaskownica/dzienniki/istnieje
+  514  cd ~/piaskownica/dzienniki
+  515  touch istnieje/plik.txt
+  516  ls istnieje nieistnieje
+  517  ls istnieje nieistnieje > wyniki.txt
+  518  cat wyniki.txt
+  519  ls istnieje nieistnieje 2> bledy.txt
+  520  cat bledy.txt
+  521  ls istnieje nieistnieje > wszystko.txt 2>&1
+  522  cat wszystko.txt
+  523  ls -l wyniki.txt bledy.txt wszystko.txt
+  524  history > ~/devops-kurs/lekcja-03/history.md
